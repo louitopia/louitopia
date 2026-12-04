@@ -13,10 +13,7 @@
 
 ## ⌘ About Me
 
-I'm a second-year Computer Science student exploring the 
-intersection of technology, creativity, and curiosity. 
-Currently building projects, expanding my technical knowledge, 
-and discovering where I belong in the ever-evolving world of tech.
+Currently navigating my second year in Computer Science, building academic and personal projects while exploring different areas of technology. I'm particularly interested in software development, cloud engineering, AI, and data-driven technologies. Still learning, experimenting, and figuring things out along the way.
 
 ## ⌘ Currently Exploring
 
