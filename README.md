@@ -1,77 +1,68 @@
 
-<!-- SYSTEM INITIALIZED -->
-
 <div align="center">
 
-# `louie.exe`
+<img src="./banner.gif" width="100%" alt="louie.exe">
 
-**T H E  A R T  O F  F I G U R I N G  T H I N G S  O U T**
+### ⌘ L E A R N I N G · B U I L D I N G · B E C O M I N G
 
-`COMPUTER SCIENCE` · `SOFTWARE DEVELOPMENT` · `DIGITAL EXPLORATION`
+`COMPUTER SCIENCE` / `DIGITAL EXPLORATION` / `EST. 2026`
 
 </div>
 
 ---
 
-## 01. // identity
+## ⌘ About Me
 
-```yaml
-username: louitopia
-education: BS Computer Science
-level: Second Year
-status: Continuously Learning
-location: Philippines
-```
+I'm a second-year Computer Science student exploring the 
+intersection of technology, creativity, and curiosity. 
+Currently building projects, expanding my technical knowledge, 
+and discovering where I belong in the ever-evolving world of tech.
 
-Currently navigating the intersection of technology, creativity,
-and curiosity. Building projects, exploring unfamiliar concepts,
-and gradually turning ideas into something functional.
+## ⌘ Currently Exploring
 
-## 02. // active research
+- Software Development
+- Artificial Intelligence
+- Machine Learning
+- Data Engineering
+- Cloud Engineering
 
-| Index | Field | Status |
-|:---|:---|:---|
-| 01 | Software Development | Exploring |
-| 02 | Artificial Intelligence | Learning |
-| 03 | Machine Learning | Learning |
-| 04 | Data Engineering | Exploring |
-| 05 | Cloud Engineering | Exploring |
+## ⌘ Tech Stack
 
-## 03. // technical arsenal
-
-**Programming Languages**
+**Languages**
 
 [![Languages](https://skillicons.dev/icons?i=java,py,html,css&theme=dark)](https://skillicons.dev)
 
 **Tools & Technologies**
 
-[![Tools](https://skillicons.dev/icons?i=git,github,sqlite,qt,vscode,figma&theme=dark)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=vscode,eclipse,git,github,sqlite,qt,figma,notion&theme=dark)](https://skillicons.dev)
 
-## 04. // project archives
+## ⌘ Project Archives
 
 | Project | Description | Status |
 |:---|:---|:---|
 | [InternTrack](https://github.com/louitopia/InternTrack) | Internship application management system | In Development |
-| Elevate | Career development platform for aspiring tech professionals | Prototype |
+| Elevate | Career development platform | Prototype |
 
-## 05. // system logs
+## ⌘ Development Logs
 
 ```text
-> initializing curiosity...
-> acquiring knowledge...
-> exploring new technologies...
-> building something meaningful...
-> progress: ongoing
+[SYSTEM] Initializing curiosity...
+[SYSTEM] Exploring new technologies...
+[SYSTEM] Expanding technical knowledge...
+[SYSTEM] Building something meaningful...
+[STATUS] Development in progress.
 ```
 
 ---
 
 <div align="center">
 
-`END OF TRANSMISSION_`
+`SIGNAL ACTIVE // TRANSMISSION ONGOING`
 
 *Permanently a work in progress.*
 
-© 2026 louitopia
+**© 2026 louitopia**
 
 </div>
+<img width="678" height="378" alt="Animated louie exe Glowing Techno Banner (0 5x)" src="https://github.com/user-attachments/assets/cfcf3ee8-0554-4d3c-b751-0eaeaec7fb2f" />
+<img width="678" height="378" alt="Animated louie exe Glowing Techno Banner (0 5x)" src="https://github.com/user-attachments/assets/0147e0d4-dfde-4ab6-9227-b61b90723c1e" />
