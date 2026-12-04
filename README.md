@@ -62,7 +62,3 @@ and discovering where I belong in the ever-evolving world of tech.
 *Permanently a work in progress.*
 
 **© 2026 louitopia**
-
-</div>
-<img width="678" height="378" alt="Animated louie exe Glowing Techno Banner (0 5x)" src="https://github.com/user-attachments/assets/cfcf3ee8-0554-4d3c-b751-0eaeaec7fb2f" />
-<img width="678" height="378" alt="Animated louie exe Glowing Techno Banner (0 5x)" src="https://github.com/user-attachments/assets/0147e0d4-dfde-4ab6-9227-b61b90723c1e" />
