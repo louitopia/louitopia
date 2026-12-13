@@ -13,7 +13,7 @@
 
 ## ⌘ About Me
 
-Currently navigating my second year in Computer Science, building academic and personal projects while exploring different areas of technology. I'm particularly interested in software development, cloud engineering, AI, and data-driven technologies. Still learning, experimenting, and figuring things out along the way.
+Hi, I am Louie! a sophomore Computer Science student, building academic and personal projects while exploring different areas of technology. I'm particularly interested in software development, cloud engineering, AI, and data-driven technologies. Still learning, experimenting, and figuring things out along the way.
 
 ## ⌘ Currently Exploring
 
