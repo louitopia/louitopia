@@ -45,21 +45,11 @@ Hey, I'm **Louie** — a sophomore Computer Science student building random tool
 
 **Languages**
 
-![Java](https://shields.io)
-![Python](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
+[![Languages](https://skillicons.dev)](https://skillicons.dev)
 
 **Tools & Platforms**
 
-![VS Code](https://shields.io)
-![Eclipse](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![SQLite](https://shields.io)
-![Qt](https://shields.io)
-![Figma](https://shields.io)
-![Notion](https://shields.io)
+[![Tools](https://skillicons.dev)](https://skillicons.dev)
 
 ---
 
