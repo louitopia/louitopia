@@ -1,12 +1,12 @@
-<div align="center">
+&#x20;\<div align="center">
 
-<img src="./banner (1).gif" width="100%" alt="louie.exe">
+\<img src="./banner (1).gif" width="100%" alt="louie.exe">
 
 ### L E A R N I N G · B U I L D I N G · B E C O M I N G
 
 `COMPUTER SCIENCE` // `DIGITAL EXPLORATION` // `EST. 2026`
 
-</div>
+\</div>
 
 ---
 
@@ -18,26 +18,7 @@ Hey, I'm **Louie** — a sophomore Computer Science student building random tool
 
 ## Currently Exploring
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <strong>Core Engineering</strong>
-      <ul>
-        <li>Software Development & System Design</li>
-        <li>Cloud Engineering & Automation</li>
-        <li>Version Control & CI/CD Workflows</li>
-      </ul>
-    </td>
-    <td valign="top" width="50%">
-      <strong>Data & Intelligence</strong>
-      <ul>
-        <li>Artificial Intelligence</li>
-        <li>Machine Learning Fundamentals</li>
-        <li>Data Engineering & Relational Databases</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+\<table>   \<tr>     \<td valign="top" width="50%">       \<strong>Core Engineering\</strong>       \<ul>         \<li>Software Development & System Design\</li>         \<li>Cloud Engineering & Automation\</li>         \<li>Version Control & CI/CD Workflows\</li>       \</ul>     \</td>     \<td valign="top" width="50%">       \<strong>Data & Intelligence\</strong>       \<ul>         \<li>Artificial Intelligence\</li>         \<li>Machine Learning Fundamentals\</li>         \<li>Data Engineering & Relational Databases\</li>       \</ul>     \</td>   \</tr> \</table>
 
 ---
 
@@ -45,11 +26,14 @@ Hey, I'm **Louie** — a sophomore Computer Science student building random tool
 
 **Languages**
 
-[![Languages](https://skillicons.dev)](https://skillicons.dev)
+
+
+\
+
 
 **Tools & Platforms**
 
-[![Tools](https://skillicons.dev)](https://skillicons.dev)
+
 
 ---
 
@@ -65,7 +49,7 @@ Hey, I'm **Louie** — a sophomore Computer Science student building random tool
 
 ---
 
-<div align="center">
+\<div align="center">
 
 `SIGNAL ACTIVE // TRANSMISSION ONGOING`
 
@@ -73,4 +57,4 @@ Hey, I'm **Louie** — a sophomore Computer Science student building random tool
 
 **© 2026 louitopia**
 
-</div>
+\</div>
