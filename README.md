@@ -12,7 +12,7 @@
 
 ## About Me
 
-Hey, I'm **Louie** — a sophomore Computer Science student building random tools, desktop apps, and academic projects while figuring out what I like most in tech. Right now, I'm spending most of my time around software development, cloud, AI, and data engineering.
+Hey, I'm **Louie**! A sophomore Computer Science student building random tools, desktop apps, and academic projects while figuring out what I like most in tech. Right now, I'm spending most of my time around software development, cloud, AI, and data engineering.
 
 ---
 
@@ -45,11 +45,11 @@ Hey, I'm **Louie** — a sophomore Computer Science student building random tool
 
 **Languages**
 
-[![Languages](https://skillicons.dev)](https://skillicons.dev)
+<img src="https://skillicons.dev" alt="Languages">
 
 **Tools & Platforms**
 
-[![Tools](https://skillicons.dev)](https://skillicons.dev)
+<img src="https://skillicons.dev" alt="Tools">
 
 ---
 
