@@ -55,10 +55,3 @@ $ cat current_status.txt
 
 <div align="center">
 
-`SIGNAL ACTIVE // TRANSMISSION ONGOING`
-
-*Permanently a work in progress.*
-
-**© 2026 louitopia**
-
-</div>
