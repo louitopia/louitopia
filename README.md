@@ -1,60 +1,53 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img src="./banner (1).gif" width="100%" alt="louie.exe">
+<img src="./banner (1).gif" width="100%" alt="louie.exe">
 
-### L E A R N I N G · B U I L D I N G · B E C O M I N G
+###   L E A R N I N G · B U I L D I N G · B E C O M I N G
 
-`COMPUTER SCIENCE` // `DIGITAL EXPLORATION` // `EST. 2026`
+`COMPUTER SCIENCE` / `DIGITAL EXPLORATION` / `EST. 2026`
 
-\</div>
-
----
-
-## About Me
-
-Hey, I'm **Louie** — a sophomore Computer Science student building random tools, desktop apps, and academic projects while figuring out what I like most in tech. Right now, I'm spending most of my time around software development, cloud, AI, and data engineering.
+</div>
 
 ---
 
-## Currently Exploring
+##  About Me
 
-\<table>   \<tr>     \<td valign="top" width="50%">       \<strong>Core Engineering\</strong>       \<ul>         \<li>Software Development & System Design\</li>         \<li>Cloud Engineering & Automation\</li>         \<li>Version Control & CI/CD Workflows\</li>       \</ul>     \</td>     \<td valign="top" width="50%">       \<strong>Data & Intelligence\</strong>       \<ul>         \<li>Artificial Intelligence\</li>         \<li>Machine Learning Fundamentals\</li>         \<li>Data Engineering & Relational Databases\</li>       \</ul>     \</td>   \</tr> \</table>
+Hi, I am Louie! a sophomore Computer Science student, building academic and personal projects while exploring different areas of technology. I'm particularly interested in software development, cloud engineering, AI, and data-driven technologies. Still learning, experimenting, and figuring things out along the way.
 
----
+##  Currently Exploring
 
-## Tech Stack
+- Software Development
+- Artificial Intelligence
+- Machine Learning
+- Data Engineering
+- Cloud Engineering
+
+##  Tech Stack
 
 **Languages**
 
+[![Languages](https://skillicons.dev)](https://skillicons.dev)
 
+**Tools & Technologies**
 
-\
+[![Tools](https://skillicons.dev)](https://skillicons.dev)
 
-
-**Tools & Platforms**
-
-
-
----
-
-## System Logs
+##  Development Logs
 
 ```text
 [SYSTEM] Initializing curiosity...
 [SYSTEM] Exploring new technologies...
 [SYSTEM] Expanding technical knowledge...
 [SYSTEM] Building something meaningful...
-[STATUS] Signal active — development in progress.
+[STATUS] Development in progress.
 ```
 
 ---
 
-\<div align="center">
+<div align="center">
 
 `SIGNAL ACTIVE // TRANSMISSION ONGOING`
 
 *Permanently a work in progress.*
 
 **© 2026 louitopia**
-
-\</div>
