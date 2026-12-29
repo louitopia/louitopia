@@ -2,44 +2,50 @@
 
 <img src="./banner (1).gif" width="100%" alt="louie.exe">
 
-###   L E A R N I N G · B U I L D I N G · B E C O M I N G
+### L E A R N I N G · B U I L D I N G · B E C O M I N G
 
-`COMPUTER SCIENCE` / `DIGITAL EXPLORATION` / `EST. 2026`
+`COMPUTER SCIENCE` // `SOFTWARE & SYSTEMS` // `EST. 2026`
 
 </div>
 
 ---
 
-##  About Me
+### About Me
 
-Hi, I am Louie! a sophomore Computer Science student, building academic and personal projects while exploring different areas of technology. I'm particularly interested in software development, cloud engineering, AI, and data-driven technologies. Still learning, experimenting, and figuring things out along the way.
+Hey, I'm **Louie** — a sophomore **Computer Science** student building desktop apps, scripts, and random tools while figuring out what I enjoy most in tech. Right now, I spend most of my time around **software development**, **cloud engineering**, **AI**, and **data systems**.
 
-##  Currently Exploring
+---
 
-- Software Development
-- Artificial Intelligence
-- Machine Learning
-- Data Engineering
-- Cloud Engineering
+### Focus Areas
 
-##  Tech Stack
+| Domain | What I'm Working On |
+| :--- | :--- |
+| **Software Engineering** | Desktop applications, clean architecture, and modular code |
+| **Data & Databases** | Relational database design, SQLite, and data engineering fundamentals |
+| **AI & Machine Learning** | Exploring practical ML workflows and intelligent tooling |
+| **Cloud & Automation** | CI/CD pipelines, GitHub Actions workflows, and version control |
 
-**Languages**
+---
 
-[![Languages](https://skillicons.dev)](https://skillicons.dev)
+### Tech Stack
 
-**Tools & Technologies**
+* **Languages:** `Java` · `Python` · `HTML5` · `CSS3`
+* **Frameworks & Libraries:** `PyQt6` · `Qt Style Sheets`
+* **Databases & Tools:** `SQLite` · `Git` · `GitHub` · `VS Code` · `Eclipse`
+* **Design & Workflow:** `Figma` · `Notion`
 
-[![Tools](https://skillicons.dev)](https://skillicons.dev)
+---
 
-##  Development Logs
+### Terminal Log
 
-```text
-[SYSTEM] Initializing curiosity...
-[SYSTEM] Exploring new technologies...
-[SYSTEM] Expanding technical knowledge...
-[SYSTEM] Building something meaningful...
-[STATUS] Development in progress.
+```bash
+\$ whoami
+louitopia — cs sophomore // builder
+
+\$ cat current_status.txt
+> Building academic & personal software projects
+> Automating workflows and breaking things until they work
+> Always learning, never finished
 ```
 
 ---
@@ -51,3 +57,5 @@ Hi, I am Louie! a sophomore Computer Science student, building academic and pers
 *Permanently a work in progress.*
 
 **© 2026 louitopia**
+
+</div>
