@@ -12,7 +12,7 @@
 
 ### About Me
 
-Hey, I'm **Louie** — a sophomore **Computer Science** student building desktop apps, scripts, and random tools while figuring out what I enjoy most in tech. Right now, I spend most of my time around **software development**, **cloud engineering**, **AI**, and **data systems**.
+Hey, I'm **Louie**! A sophomore **Computer Science** student building desktop apps, scripts, and random tools while figuring out what I enjoy most in tech. Right now, I spend most of my time around **software development**, **cloud engineering**, **AI**, and **data systems**.
 
 ---
 
