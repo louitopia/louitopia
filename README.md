@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="./banner (1).gif" width="100%" alt="louie.exe">
 
@@ -12,7 +12,7 @@
 
 ### About Me
 
-Hey, I'm **Louie**! A sophomore **Computer Science** student building desktop apps, scripts, and random tools while figuring out what I enjoy most in tech. Right now, I spend most of my time around **software development**, **cloud engineering**, **AI**, and **data systems**.
+Hey, I'm **Louie**! A sophomore **Computer Science** student building desktop apps, scripts, and random tools while exploring different areas of technology. I'm particularly interested in **software development**, **data engineering**, **data analysis**, **cloud engineering**, and **artificial intelligence**.
 
 ---
 
@@ -21,17 +21,19 @@ Hey, I'm **Louie**! A sophomore **Computer Science** student building desktop ap
 | Domain | What I'm Working On |
 | :--- | :--- |
 | **Software Engineering** | Desktop applications, clean architecture, and modular code |
-| **Data & Databases** | Relational database design, SQLite, and data engineering fundamentals |
+| **Data Engineering** | Relational database design, SQL, data processing, and data pipelines |
+| **Data Analysis** | Data exploration, visualization, and extracting meaningful insights |
 | **AI & Machine Learning** | Exploring practical ML workflows and intelligent tooling |
-| **Cloud & Automation** | CI/CD pipelines, GitHub Actions workflows, and version control |
+| **Cloud & Automation** | Cloud fundamentals, CI/CD pipelines, GitHub Actions workflows, and version control |
 
 ---
 
 ### Tech Stack
 
 * **Languages:** `Java` · `Python` · `HTML5` · `CSS3`
-* **Frameworks & Libraries:** `PyQt6` · `Qt Style Sheets`
-* **Databases & Tools:** `SQLite` · `Git` · `GitHub` · `VS Code` · `Eclipse`
+* **Databases:** `SQLite` · `MySQL`
+* **Development Tools:** `Git` · `GitHub` · `VS Code` · `Eclipse`
+* **Cloud & Automation:** `GitHub Actions`
 * **Design & Workflow:** `Figma` · `Notion`
 
 ---
@@ -39,11 +41,12 @@ Hey, I'm **Louie**! A sophomore **Computer Science** student building desktop ap
 ### Terminal Log
 
 ```bash
-\$ whoami
+$ whoami
 louitopia — cs sophomore // builder
 
-\$ cat current_status.txt
+$ cat current_status.txt
 > Building academic & personal software projects
+> Exploring software, data, and cloud technologies
 > Automating workflows and breaking things until they work
 > Always learning, never finished
 ```
