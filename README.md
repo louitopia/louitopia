@@ -33,7 +33,7 @@ Hey, I'm **Louie**! A sophomore **Computer Science** student building desktop ap
 * **Languages:** `Java` · `Python` · `HTML5` · `CSS3`
 * **Databases:** `SQLite` · `MySQL`
 * **Development Tools:** `Git` · `GitHub` · `VS Code` · `Eclipse`
-* **Cloud & Automation:** `GitHub Actions`
+* **Cloud & Automation:** `GitHub Actions` · ` AWS Services ` 
 * **Design & Workflow:** `Figma` · `Notion`
 
 ---
