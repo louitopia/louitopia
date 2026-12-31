@@ -12,7 +12,7 @@
 
 ### About Me
 
-Hey, I'm **Louie**! A sophomore **Computer Science** student building desktop apps, scripts, and random tools while exploring different areas of technology. I'm particularly interested in **software development**, **data engineering**, **data analysis**, **cloud engineering**, and **artificial intelligence**.
+Hey, I'm **Louie**! A sophomore Computer Science student building desktop apps, scripts, and random tools while exploring different areas of technology. I'm particularly interested in software development, data engineering, data analysis, cloud engineering, and artificial intelligence.
 
 ---
 
@@ -52,14 +52,6 @@ $ cat current_status.txt
 ```
 
 ---
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/louitopia/louitopia/refs/heads/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/louitopia/louitopia/refs/heads/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/louitopia/louitopia/refs/heads/output/github-snake.svg" />
-  </picture>
-</div>
 
 
 
