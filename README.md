@@ -1,3 +1,7 @@
+ <div align="center">
+
+<img src="./banner (1).gif" width="100%" alt="louie.exe">
+
 ### L E A R N I N G · B U I L D I N G · B E C O M I N G
 
 `COMPUTER SCIENCE` // `SOFTWARE & SYSTEMS` // `EST. 2026`
